@@ -5,4 +5,9 @@
   </picture>
 </p>
 
-<p align="center">Děláme <a href="https://www.instagram.com/nisa460game/">NISA⁴⁶⁰</a>, noční Liberec ve stylu prvního PlayStationu.</p>
+<p align="center">
+  <img src="logo-pruhled-text.gif" alt="Znak se otevře do západu slunce nad Ještědem" width="49%">
+  <img src="logo-odraz-text.gif" alt="Znak na mostě nad Nisou mezi libereckými památkami" width="49%">
+</p>
+
+<p align="center">Děláme <a href="https://nisa460.cz">NISA⁴⁶⁰</a>, noční Liberec ve stylu prvního PlayStationu.</p>
